@@ -1,1 +1,1 @@
-# Medical-waste-classification
+The notebook MedicalWaste.ipynb is the original Colab notebook used for the first submission. It requires a private Google Drive copy of the dataset. The reproducible notebook (Kaggle) with the final results will be added to this repository.
