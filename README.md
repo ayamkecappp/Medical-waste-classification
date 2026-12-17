@@ -31,9 +31,8 @@ The learning rates were not tuned per model, so the comparison reflects each mod
 
 ## Repository structure
 
-- `medical-waste-image-classification.ipynb`: full notebook with outputs (data split, oversampling, training, evaluation).
-- `results/`: training logs, test predictions, confusion matrices, training curves, and summary tables.
-- `legacy/MedicalWaste.ipynb`: original exploratory Colab notebook from the first submission. It requires a private Google Drive copy of the dataset and is not used for the reported results.
+- `MedicalWaste.ipynb`: full notebook with outputs (data split, oversampling, training, evaluation).
+- `results/`: training logs, test predictions, class reports, confusion matrices, training curves, and summary tables.
 
 ## Reproducing
 
