@@ -1,0 +1,9 @@
+{
+  "finished": true,
+  "split_id": "bda08c029e",
+  "test_loss": 0.11019054055213928,
+  "test_accuracy": 0.9591977596282959,
+  "training_images": 9831,
+  "steps_per_epoch": 615,
+  "batch_size": 16
+}

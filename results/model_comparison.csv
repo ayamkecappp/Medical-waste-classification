@@ -1,0 +1,4 @@
+Model,Test Accuracy,Test Loss,Macro-Precision,Macro-Recall,Macro-F1,Weighted-F1
+CNN,92.19%,0.1924,0.92,0.91,0.91,0.92
+GoogLeNet,95.92%,0.1102,0.95,0.95,0.95,0.96
+CKAN,76.83%,1.6186,0.80,0.75,0.74,0.75
